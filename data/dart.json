@@ -1,5 +1,32 @@
 [
   {
+    "company": "하이브",
+    "industry": "엔터",
+    "date": "20261125",
+    "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800487"
+  },
+  {
+    "company": "하이브",
+    "industry": "엔터",
+    "date": "20261124",
+    "title": "[기재정정]타법인주식및출자증권취득결정",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124801000"
+  },
+  {
+    "company": "하이브",
+    "industry": "엔터",
+    "date": "20261124",
+    "title": "[기재정정]타법인주식및출자증권처분결정",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800768"
+  },
+  {
     "company": "카카오게임즈",
     "industry": "게임",
     "date": "20261116",
@@ -117,13 +144,22 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014900192"
   },
   {
-    "company": "큐브엔터",
-    "industry": "엔터",
-    "date": "20260831",
-    "title": "[기재정정]주요사항보고서(유상증자결정)",
-    "kind": "정정",
+    "company": "당근마켓",
+    "industry": "IT",
+    "date": "20261127",
+    "title": "분기보고서 (2026.09)",
+    "kind": "정기보고서",
     "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001295"
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000285"
+  },
+  {
+    "company": "무신사",
+    "industry": "IT",
+    "date": "20261127",
+    "title": "분기보고서 (2026.09)",
+    "kind": "정기보고서",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000295"
   },
   {
     "company": "넷마블",
@@ -594,22 +630,22 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000224"
   },
   {
-    "company": "당근마켓",
+    "company": "삼성에스디에스",
     "industry": "IT",
-    "date": "20260831",
-    "title": "반기보고서 (2026.06)",
-    "kind": "정기보고서",
+    "date": "20261127",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "kind": "주요사항",
     "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000269"
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001039"
   },
   {
-    "company": "무신사",
-    "industry": "IT",
-    "date": "20260831",
-    "title": "반기보고서 (2026.06)",
-    "kind": "정기보고서",
+    "company": "제일기획",
+    "industry": "미디어",
+    "date": "20261124",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "kind": "주요사항",
     "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000288"
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000020"
   },
   {
     "company": "더블유게임즈",
@@ -709,33 +745,6 @@
     "kind": "주요사항",
     "topics": [],
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000349"
-  },
-  {
-    "company": "에스케이브로드밴드",
-    "industry": "통신",
-    "date": "20260827",
-    "title": "주요사항보고서(회사분할결정)",
-    "kind": "주요사항",
-    "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260827001001"
-  },
-  {
-    "company": "에스케이텔레콤",
-    "industry": "통신",
-    "date": "20260827",
-    "title": "주요사항보고서(자기주식처분결정)",
-    "kind": "주요사항",
-    "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260827000390"
-  },
-  {
-    "company": "하이브",
-    "industry": "엔터",
-    "date": "20260825",
-    "title": "주요사항보고서(자기주식처분결정)",
-    "kind": "주요사항",
-    "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000350"
   },
   {
     "company": "펄어비스",

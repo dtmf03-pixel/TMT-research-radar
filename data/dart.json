@@ -1,5 +1,14 @@
 [
   {
+    "company": "다우기술",
+    "industry": "IT",
+    "date": "20261203",
+    "title": "[기재정정]증권신고서(채무증권)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000378"
+  },
+  {
     "company": "하이브",
     "industry": "엔터",
     "date": "20261125",
@@ -628,6 +637,15 @@
     "kind": "정기보고서",
     "topics": [],
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000224"
+  },
+  {
+    "company": "카카오",
+    "industry": "IT",
+    "date": "20261130",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "kind": "주요사항",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358"
   },
   {
     "company": "삼성에스디에스",

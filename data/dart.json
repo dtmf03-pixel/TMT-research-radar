@@ -1,5 +1,41 @@
 [
   {
+    "company": "더블유게임즈",
+    "industry": "게임",
+    "date": "20261211",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000532"
+  },
+  {
+    "company": "카카오",
+    "industry": "IT",
+    "date": "20261208",
+    "title": "[기재정정]주요사항보고서(회사분할결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000151"
+  },
+  {
+    "company": "카카오",
+    "industry": "IT",
+    "date": "20261208",
+    "title": "[기재정정]주요사항보고서(회사합병결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000125"
+  },
+  {
+    "company": "넷마블",
+    "industry": "게임",
+    "date": "20261207",
+    "title": "[기재정정]타법인주식및출자증권취득결정",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800681"
+  },
+  {
     "company": "다우기술",
     "industry": "IT",
     "date": "20261203",
@@ -639,6 +675,15 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000224"
   },
   {
+    "company": "씨제이이엔엠",
+    "industry": "미디어",
+    "date": "20261210",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "kind": "주요사항",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000537"
+  },
+  {
     "company": "카카오",
     "industry": "IT",
     "date": "20261130",
@@ -747,22 +792,13 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000178"
   },
   {
-    "company": "시프트업",
-    "industry": "게임",
-    "date": "20260910",
-    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
-    "kind": "주요사항",
+    "company": "다우기술",
+    "industry": "IT",
+    "date": "20261209",
+    "title": "증권발행실적보고서",
+    "kind": "실적",
     "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910000386"
-  },
-  {
-    "company": "케이티",
-    "industry": "통신",
-    "date": "20260909",
-    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
-    "kind": "주요사항",
-    "topics": [],
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000349"
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000442"
   },
   {
     "company": "펄어비스",

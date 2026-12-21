@@ -1,5 +1,23 @@
 [
   {
+    "company": "비바리퍼블리카",
+    "industry": "IT",
+    "date": "20261218",
+    "title": "[기재정정]특수관계인에대한출자",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000487"
+  },
+  {
+    "company": "네오위즈",
+    "industry": "게임",
+    "date": "20261217",
+    "title": "[첨부정정]주요사항보고서(회사합병결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000591"
+  },
+  {
     "company": "더블유게임즈",
     "industry": "게임",
     "date": "20261211",
@@ -673,6 +691,24 @@
     "kind": "정기보고서",
     "topics": [],
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000224"
+  },
+  {
+    "company": "네오위즈",
+    "industry": "게임",
+    "date": "20261216",
+    "title": "주요사항보고서(회사합병결정)",
+    "kind": "주요사항",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000303"
+  },
+  {
+    "company": "케이티",
+    "industry": "통신",
+    "date": "20261215",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "kind": "주요사항",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497"
   },
   {
     "company": "씨제이이엔엠",

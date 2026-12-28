@@ -1,5 +1,59 @@
 [
   {
+    "company": "크래프톤",
+    "industry": "게임",
+    "date": "20261224",
+    "title": "[기재정정]특수관계인에대한출자",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000436"
+  },
+  {
+    "company": "크래프톤",
+    "industry": "게임",
+    "date": "20261224",
+    "title": "[기재정정]타법인주식및출자증권취득결정",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800488"
+  },
+  {
+    "company": "네오위즈",
+    "industry": "게임",
+    "date": "20261223",
+    "title": "[첨부정정]주요사항보고서(회사합병결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000452"
+  },
+  {
+    "company": "에스케이브로드밴드",
+    "industry": "통신",
+    "date": "20261223",
+    "title": "[기재정정]증권신고서(분할)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000790"
+  },
+  {
+    "company": "다우기술",
+    "industry": "IT",
+    "date": "20261223",
+    "title": "[기재정정]타법인주식및출자증권취득결정",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800777"
+  },
+  {
+    "company": "더블유게임즈",
+    "industry": "게임",
+    "date": "20261221",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "kind": "정정",
+    "topics": [],
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000238"
+  },
+  {
     "company": "비바리퍼블리카",
     "industry": "IT",
     "date": "20261218",

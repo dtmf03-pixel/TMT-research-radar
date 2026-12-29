@@ -50,12 +50,6 @@
     "image_source": "뉴시스",
     "image_host": "www.newsis.com"
   },
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vVHEybEFPQUtJam1YTm1IOE9kU1pyVVQ0aXNjanY0VERHV0lMTTNmTGREd0xLWEljVmY4dXVTZE5jaWhncnNZTUVoWldxUG9oSWNhU1dUdm9CLTFx?oc=5": {
-    "image": "https://img.newspim.com/news/2026/09/04/2609041352068120_672_tc.jpg",
-    "image_alt": "美 타임 '최고의 K드라마' 1위에 '100일의 거짓말'…CJ ENM 4편 최다 선정",
-    "image_source": "뉴스핌",
-    "image_host": "www.newspim.com"
-  },
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeUstYlIwakhmRWZ0bkJuTUMwZndXeWgyRFJGWVJIMmdWQmdKWGVhMnJsR2I0SFNFaENsRUpORmZFQktXQ1FvblVvanptRGNrbHZPbEswWUZyZEdwQWNnZ2NaZGxWNFNBbVVPS2hVQXRVazZDX3NFQ3lBLTdnSk5vNGVkSkZtZk9SSlE?oc=5": {
     "image": "https://www.chosun.com/resizer/v2/GYZWMZJZG4ZGCN3CMYYWKZTCHA.jpg?auth=9c27ee147ad1da581959fe2733c7385fbfdb7e7032a21a2471cb99f818c4e771&width=700&height=367&smart=true",
     "image_alt": "강하늘, '국제시장2'로 '국민아들' 등극한다 \"부모님께 보여주고 싶은 영화\"",
@@ -106,108 +100,6 @@
     "image_source": "스페셜타임스",
     "image_host": "www.specialtimes.co.kr"
   },
-  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5adl9MNGQydGdiQXdjbVRBRnFpNkRPRzJRZWxoR3FsVWJ6M0hyblhTOGI4RjJydnlLZk01UUZFVHVkcGphVVdkMXJSSGc?oc=5": {
-    "image": "https://img.ehom.kr/news/2026/12/26/eded5a2a63546248f8b29576093596b7093206.jpg",
-    "image_alt": "AI 쇼핑 B2A 시대 - 소비자보다 AI에 먼저 팔아라, 상품 설명부터 바꾼다",
-    "image_source": "한국AI부동산신문",
-    "image_host": "www.kairnews.com"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9odzRkeEl4eGJ5Z3lwWDFCWmFFMDhteXVfQURlRHZEWjF4dVc3VWZOQmJ5VDRRS0JqbThNaE54MU9ndnZiYUU3VEh6REpzbkE?oc=5": {
-    "image": "https://www.enewko.com/wp-content/uploads/2026/12/enewko-lku-ad-subcontract-20261226.jpg",
-    "image_alt": "촬영일 전에 줬는데 위법 판정… 광고대행사 5곳 계약서 지연 730건 제재",
-    "image_source": "이뉴스코리아",
-    "image_host": "www.enewko.com"
-  },
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SQW9sbjB2NFZKZmxFQTNKNkxCakRMQkE4ZVlSLUU0V2RLSXlOd3VkYWFVQ1ZENlFrMW1XRS1CUUVRaGJyUmhzTU5YWnd3Tmg4bG5Xc01kek85NU5IWHhJbV8yNGRYeENSYkhQMGtQbUhVMmFid29lWmlR0gF6QVVfeXFMTV93M3k3MGlIbVd5ZkYtVE03a0lRMmJqSjF5ZG13NmRVbjZVVmI1ZlU4YlpoMkJxc2xBYzFVTnJDa3R0MEN4enR2RURuTElTeEdyLTBPZ3Z1QThjQ2ktZjlmZ2ZWOEhuMlp6YmdDajhGbndBU2RQcExsQXc?oc=5": {
-    "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/26/desk_20261226_203146_1_14_Large.jpg",
-    "image_alt": "1순위 신인 이동근의 덩크쇼‥KT 3연패 탈출",
-    "image_source": "MBC 뉴스",
-    "image_host": "imnews.imbc.com"
-  },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zR0hFTG1aSUlxdXEtdFFCNkRpTEdZMGFuZmJpVXVNTkN1cURSZ2ZaRmRvZUp5VW8wSy1mZ1RvNUJzRWZZckNTZ0VUSE90NXd0VUVvU1E5UGdlX1lyb0ZtcXdVbW8xTzQ?oc=5": {
-    "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261226/AKR202612261857398rZ_01_i.jpg",
-    "image_alt": "프로농구 정관장, DB 꺾고 단독 선두…kt는 3연패 탈출",
-    "image_source": "연합뉴스TV",
-    "image_host": "www.yonhapnewstv.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZU3lMSFlMNWFMSVFKWHViQmwyYzNHRUZLeng4YThNajdESjhlc3ZWVVMwTVpkM25mSFFqNGtsOC1JZHdMaUE0MTFOc3BnX2pBTVg0MFotMW5GT1h3X1pReThQb2FQUElxeF8tblU0UEk?oc=5": {
-    "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5099215_2096183_134.jpg",
-    "image_alt": "SKT·KT·LGU+, 연말 멤버십 혜택 확대…장기고객 마케팅 경쟁",
-    "image_source": "신아일보",
-    "image_host": "www.shinailbo.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qZTY2UlQwcjNWTGx6cWN0TEd3MkY2TnpyQjRaOHYtSlpOZDMzc1BWb3hGMVBwZml1cC1lR1FqVXJENWl2SV9JenExS2x3UmZubVpWNmUyTW9MbDd5cWpQcHBGX01ZT3lhYzlxSTRqUkPSAXRBVV95cUxNbVZyUFRLMlJLSDBUekExRE9UTklWVW9Va2k3M0F2RXZkWkNidHNJN0dMZFhxTHdMMjNibkliNjhvVDVhMERreFM5dEFkUkY5Y29vRkxYU2dxajJlZHBabG5FNVNzMkRzWWMxTW1YeVM5QWFwWg?oc=5": {
-    "image": "https://cdn.it.chosun.com/news/photo/202612/3000000004093_504703_1518.jpg",
-    "image_alt": "키즈폰 꼭 사야 할까…자급제·알뜰폰 쓰면 2년간 최대 25만원↓",
-    "image_source": "IT조선",
-    "image_host": "it.chosun.com"
-  },
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE15WVVGN2tZbEwzU2liaGo1b0hFbkd4empCRFZNcDhzQTMxYTNiU1BMUWZ5ZkF6ZnI0bnRCUG1iNTMtQnRUdFlnSGJxaGlfU3RWX1hhYXNCQWtjcTdRbkc4SHNjM0pTYmo2SG1nTjZBZ9IBc0FVX3lxTFBBS0xTQ2JCNUNDakR5ZnFWYlJuQk5GX0FHOGE1ZU5sU0pYZnJqTlJYT0hEeHFkeC1wQnlPUGNoOG9UdkpWSDUyY193OHpBbTBlVTAzTmJhVzYzSUN2ZWUwc3RrYmNocWV2Nk15TnJ5N29Od3c?oc=5": {
-    "image": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1438903_1616155_3511_v150.jpg",
-    "image_alt": "SKT·KT·LGU+, 멤버십·장기고객 프로모션…따뜻한 연말만들기",
-    "image_source": "데일리한국",
-    "image_host": "daily.hankooki.com"
-  },
-  "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdERUUVR6WHlkT1Z2R2c2ZFhISmk0bENZYkRqejl5cG83dU8tdE1GcEpPVWpYcWw1RDBIUmVNbWxzc1NiTUxyRDFPUDAya3ZHMzRGOGxBRG45X0pZTldmTjRMVnRBUWdEbGZBeFZpRWxSVnpVMFlqRllEV2YwLWFmemc2WHczdkFwLUJSeXFZNkg3U0lwc254NVV5clptS24td0Q3aUdBRTUxa2NrWlliZkZfOFczcnBBRDk1eXBVdmVQeUluUUFtbXZMZ1dsQXh2OV9EVTYwdUtrUVRCOHU3OGhQemhJSmJvU0h5Ymt3RjA2dnN3dWNfUWpEc21JbEJMNFlhRWxrZ1I?oc=5": {
-    "image": "https://games.gg/api/og/content/?kind=guide&key=pubg-e%EC%8A%A4%ED%8F%AC%EC%B8%A0-2027-%EB%A1%9C%EB%93%9C%EB%A7%B5-%ED%8E%98%EC%9D%B4%EC%A6%88-%EC%A7%80%EC%97%AD-pgs%EC%99%80-pgc&lang=ko&u=tqnwx2&v=3",
-    "image_alt": "PUBG e스포츠 2027 로드맵: 페이즈, 지역 리그, PGS와 PGC",
-    "image_source": "games.gg",
-    "image_host": "games.gg"
-  },
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEFTdDU3RmdMREZCbUNzR09RSUIxWFlUdzhoWXpORlhEeUFwZEZweV8xOVdZZnpCQWNuc0k4NEpOQW5DT2hGSG04SWU0bXZCajhOMV9VaEExS2xCWkxFR0h2QUFvVHlpV2h2SExaNTdMUjA3bEw3NHRmZTUxRS12ZTN3X18?oc=5": {
-    "image": "https://www.sportschosun.com/article/html/2026/12/26/2026122601001515700114171_w.jpg",
-    "image_alt": "'세븐나이츠 리버스', 첫 리버스 영웅 '무극의 패왕 태오' 등장… 크리스마스 이벤트도",
-    "image_source": "스포츠조선",
-    "image_host": "www.sportschosun.com"
-  },
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Oa1drdUpzWWNGdGxlOUstdmUtMDZJWDZVYXVyTlhuRnh4WEpmaG1nSXNKSWk3Y2Y3bzhaZ1RPMWNiMkhQSFVIdHJfbTlBUmd2bzZXSzBHM1VvdXplbEpuRTZpdl91NnJOZ21rWnlzNWg5WlU?oc=5": {
-    "image": "https://cdn.startuptoday.co.kr/news/photo/202612/823051_621854_2616.jpg",
-    "image_alt": "[이슈] 'MMORPG 명가'엔씨, 칼 대신 마법봉 들었다...'아스오라' 기대↑",
-    "image_source": "오늘경제",
-    "image_host": "www.startuptoday.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FTlJTYXpmUEp6b0JJMDBwTzVzOThJcUVaREo1ZkYyVGQwWUJpVFZuejNNXzBIY01BN0RoZWE1U3FRSmdKUVFUdldERHMzUFh1SFhfQ2doVENIZDNGcXlwelJBNFdJdHRQZlJRSE5aTQ?oc=5": {
-    "image": "https://cdn.weeklytoday.com/news/thumbnail/202612/806882_1013672_2941_v150.jpg",
-    "image_alt": "[위클리오늘] 엔씨, 2027년까지 글로벌 신작 10종 출시…리니지M 중국·클래식 일본 진출",
-    "image_source": "위클리오늘",
-    "image_host": "www.weeklytoday.com"
-  },
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jVS1mb29sdmRwajBtY3FoRGR4Yi1zR0tlR2EzeE1EdU81TlFpVTBoVmg5OTdlX0U1ZFZYbzBQTEVKdm41dnItR3BldVFpOERZZWFwc0lnMTVCc2E1ejJTU1A5Zk9uZWZtY1NDcw?oc=5": {
-    "image": "https://cdn.econovill.com/news/thumbnail/202612/762097_741354_1620_v150.jpg",
-    "image_alt": "신형엔진 장착한 엔씨, 연매출 2조8000억원 쏜다",
-    "image_source": "ER 이코노믹리뷰",
-    "image_host": "www.econovill.com"
-  },
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBV1NndExFQnBLUlIwZWVEcUpsN0NJZms5eVBGcFNaUDY0RE44NzQ5Z0ZjNndRWjRpVThDc2xCZGdvVHBaWXl0ZmhpV3Q2MkZtYXYxLWdkWWd4enJTaGp5bE9maTEzZWY1RXNzTGpZY0pQa0NKUWo0Mm5QOA?oc=5": {
-    "image": "https://photo.newsen.com/news_photo/2026/12/27/202612270906080410_1.jpg",
-    "image_alt": "서인영, ♥최지훈과 결혼식 웨딩드레스 포착…불화설 조민아도 참석",
-    "image_source": "뉴스엔",
-    "image_host": "www.newsen.com"
-  },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RdnZ5WTlHZWMta0k3V2ltdkFaX3gtRjgxcVZfRlhwVU1BZEJOMXRXLTdwaWpVdVg3RGExSUs2Q3VYa1dtQjJlTTRBU3FNajhOdzg4V2MzSmszOUVJVm5tUjN0NjFqb2PSAWtBVV95cUxQMzFjVkRabzRVSndQQkN2LWhMWmNCQjRQbjVjdHVoS0ozUjNWWjNCdUFtRmZfcGIwcWJtMndxS2x1dnRPb0VOdklzN1EyeThDeHN3MG9wWGQwYjB0X3dwN3g1V1E0eTdjcWllZw?oc=5": {
-    "image": "https://cdn.gamey.kr/news/thumbnail/202612/3020521_177897_4157_v150.jpg",
-    "image_alt": "대상 받으면 컴투스 서류전형 통과...'컴:온' 접수 시작",
-    "image_source": "게임와이",
-    "image_host": "www.gamey.kr"
-  },
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jU2dKS05sVE1GRWlNV1N6TlM1TUxlVXJmaUJmNnVxX3JwMjl3ZFVBR2tHWFhSanFmY1ljT18zcVBGd25BZ0ZsX1RvY0NwMzBidjB3UmMtaUVWakp4Q1Z0RzRWbVJlMERfWDl0WW5TNXcxQUk?oc=5": {
-    "image": "https://www.judal.co.kr/images/stockAI/11807.png",
-    "image_alt": "컴투스엔 투자분석 2026. 12. 25",
-    "image_source": "주달",
-    "image_host": "www.judal.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NaHZvdGRBNElqM293X2RNZEZfWXFRVTI4QzU3MjFDQXdTRFlvRGhndktUMzVwVEZER1dWRHBaOFpPUlJ1VkRfZjAwRzNuREExZHN2bklqTzhQUQ?oc=5": {
-    "image": "https://img.hankyung.com/photo/202612/01.46840078.1.png",
-    "image_alt": "풍선 들고 다니던 이모들 '깜짝'…팬들 손에서 터진 '잭팟' [김예랑의 K컬처인사이드]",
-    "image_source": "한국경제",
-    "image_host": "www.hankyung.com"
-  },
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3gzOGFNM3ZHbWJyVUR6MHZfakhwSW1uWVpzd2VtSUhFMm4zaFFwdFlHUUg4bThzQkpJN1JFQzVhYXVRODVjaE5CUUNRODBUQ2ljdkF6Z0lfMDc0YUNad2RqWDlmQklUamc1c3c5aTBtLTNPeS1CNEVsS0c4Y1M1TGp2T1pyZ3pTX3c?oc=5": {
-    "image": "https://www.chosun.com/resizer/v2/MJRWEZLGHAYTSNZSMM2TEYZRGM.jpg?auth=405c9e0c0c8597021f827ac5286a1cc4a57479e8f31fa69630ff03d669df9fcf&width=530&height=278&smart=true",
-    "image_alt": "천만 영화 ‘국제시장’ 돌아온다..이성민·강하늘 뭉친 ‘국제시장2’ 1월 27일 개봉 [공식]",
-    "image_source": "조선일보",
-    "image_host": "www.chosun.com"
-  },
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxONEhNOGZwbWJKLUNkYjA0Q1JWN3l4d2lsMjhHZXl3OEc3eDl0TzlNTzZaZEphZVRxNlVYUk9yTVpTeEYxR05pbmlDSnZ6Uy1wd0phcUN0U2g3TUJDUFZiWWVEU2ZQekFwSWN6aXRNY016cm1aTDJzWnBEN0w1ckRna2lEUnJzelVXOWc?oc=5": {
     "image": "https://www.chosun.com/resizer/v2/G44WCMLDMY3GIMZZMMYWKNDBGM.jpg?auth=c56027c739eca4a2bf117e09b7e3221bc0e406a583b1daa1ac3936e4beff202c&width=700&height=367&smart=true",
     "image_alt": "\"성탄절 잘 보내이소\"…이성민·강하늘→박진주 '국제시장2', 크리스마스 셀카 공개",
@@ -220,167 +112,15 @@
     "image_source": "문화일보",
     "image_host": "www.munhwa.com"
   },
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNnJ3U3c3cXItOWZaQnNIRHdkR090dVRUTzNuUWRpeFNpWlJxdUVWbU1KNldNa0otLW5MLUw3V1JrTjZpa0F1bW5FdmFOYy1wQWVVYXVfZVEyT1ZLWS1LYjdlN01VR2RMd283OWpqMNIBc0FVX3lxTE5EdEtSZ0M4X2NMdjZFYU1YN3dUVS1QRmM3NnhTTXMxQ3l2TUpYOXVpaEtyUHlFZWpmX2ZGejBYeTVrRndzM2lzZk5YZDR5NGRIOUlKeWpRQjloRkVmSnN1WHc1M25iZko2T1VObFpRSllRdVk?oc=5": {
-    "image": "https://cdn.sisajournal.com/news/thumbnail/202612/398408_408195_1920_v150.jpg",
-    "image_alt": "계약서 없이 제작 먼저…HS애드·대홍기획 등 5곳 제재",
-    "image_source": "시사저널",
-    "image_host": "www.sisajournal.com"
-  },
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zLTBPRGpxT0E4ZzEtRk14cmNYNjU3MTRrM0ptY2pOMFc0VE1rWlkwcFN2WloxeWRKMS11RHRUdE1YSHoxQW1la2VwZE5jVEVENlI5eg?oc=5": {
-    "image": "https://img.etoday.co.kr/pto_db/2026/12/20261222135738_2437418_1000_1114.jpg",
-    "image_alt": "'우리들의 발라드2' 톱6 전원, SM C&C와 전속계약",
-    "image_source": "이투데이",
-    "image_host": "www.etoday.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JeDVwYmdLTmo1MzdkbzF6U0RkZndaNklaWEwxZURQTHZOTWl4WEV0ZEVORVNMQkh6SHM4c2ptYW12TjhFVmJLU09iWXV0WjdNSEFEM3VaT0NHN1pUcDdYdGdESmg?oc=5": null,
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkbkRzTFFGZklTQzBDeDhXOVdBZ2IxVkhfcGxsQkVLU0tJNmJqWi1HWVRXV2tSXzhFZ3JZY0ZxRW9XcVVLdHBKSTg0QjQxcmVGSEE2OUZHZXVzVXJzeEZZ?oc=5": null,
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sOHVOOThyblRReEtKWG1PQVd5RWN5RnNPYU55LW1ROWtDWTRKckw5R3Bhazczd1I4TDVJekZpd3N6XzV5ci1KZ1JJV09IVUdiV282Szl4MmlnOXZy?oc=5": {
-    "image": "https://img.newspim.com/news/2026/12/28/2612281014372340_t1.jpg",
-    "image_alt": "SK하이닉스, HBM4E 조기 양산 배경은…삼성보다 빠른 후공정 대응",
-    "image_source": "뉴스핌",
-    "image_host": "www.newspim.com"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5": {
-    "image": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/28/jh1215_20261228_093052_48f838b4.jpg",
-    "image_alt": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
-    "image_source": "MBC 뉴스",
-    "image_host": "imnews.imbc.com"
-  },
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1paHU5WjJsSzN1ZW1oamp1VkFSdVNoTDNWa0VsNGR2bDJvRE1EdVp2OUEwcFRqZ1E5SGlfTjFXM1lOVlRULWdlSV95TEVqTy02UkFyd3FsU1AxT3NObEcyUDRIaXNwVEpmLW9rZmtUQWRhaWlEQ2JqTdIBeEFVX3lxTE1paHU5WjJsSzN1ZW1oamp1VkFSdVNoTDNWa0VsNGR2bDJvRE1EdVp2OUEwcFRqZ1E5SGlfTjFXM1lOVlRULWdlSV95TEVqTy02UkFyd3FsU1AxT3NObEcyUDRIaXNwVEpmLW9rZmtUQWRhaWlEQ2JqTQ?oc=5": {
-    "image": "https://img1.newsis.com/2022/06/13/NISI20220613_0001018272_web.jpg",
-    "image_alt": "하나證 \"SK하이닉스, 주가에 다운사이클 선반영…목표가 280만원 유지\"",
-    "image_source": "뉴시스",
-    "image_host": "mobile.newsis.com"
-  },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTg?oc=5": {
-    "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228024500003_01_i_P4.jpg",
-    "image_alt": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vamtGbWY0Z0xiMzhydTg2R3BpTzJqT3JxcTVZV3ZOVTVLRWJObUJmNUhtejdkZVpIVkJpSjZQd3lFX0tIMXNvZzk2bzZKeWVKNmx0YnVUMjMxRTjSAWBBVV95cUxPcDA1a29YYmlBcWhyaHVvWHBvTVBOM21EdWlucUtmTVlrblE5ck9jV0R3Q09EQTEyelFCVmdLNURVMmFDa05sNmEtWktjTXVLb0xZWW1hQjYySmVMTGNaaVo?oc=5": {
-    "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228021700003_01_i_P4.jpg",
-    "image_alt": "삼성전자 이원진 \"에이전틱 AI, TV 재정의…개인 맞춤화 핵심\"",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tdXV0bDVycnN5UnFvdjFHRkg0bnAyUUFFaHpLd0QwajN3ODVoYndOUDFzMGp5WVBrNUl4cWxadDNuQXE0YjZzMVEyNA?oc=5": {
-    "image": "https://image.inews24.com/v1/aff76c7d67feb9.jpg",
-    "image_alt": "삼성전자, 새해 '삼세페' 개최⋯스마트폰·소상공인 혜택 확대",
-    "image_source": "아이뉴스24",
-    "image_host": "www.inews24.com"
-  },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kaGhReVFtWmRUY19JMWxTdDBDUlljLVBzWHpVcWVadmFrR3VkaWlHdTkxUV9jU2dxUi1sM2RoaFZHZHA5dXllV3Y0dnN5STR6dG00MTlsaUthR03SAWBBVV95cUxOUDFCdGFqaHFkd3ZyYVQzYlQ2aHBRLWJJSjZWT3p1VFF4bHdFVmE5NVBvSnFXaDJ1LW5fWHFVN1FybTZBVXVxSnZBdlhYdmFibVIyY1dVdlFCWm1YcXp4OEM?oc=5": {
-    "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031500017_01_i_P4.jpg",
-    "image_alt": "KT, 기업용 무선에 '앱슬라이싱' 도입…업무·개인망 분리",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwOGRpUmZySGhSZWJldVgwMnloSHpoQ0pma0ttWmNoa3Y2a2lyUm03VlBKSmFtaXdOcHdjbWR1REhpMGYzTzlOWUVwZHo1YkdDNjBpWHpR?oc=5": {
-    "image": "https://image.zdnet.co.kr/2026/12/28/6ca45da7db763c9dbd5663e7a5a51823.jpg",
-    "image_alt": "KT, 스마트폰 한 대로 업무·개인용 통신망 나눠 쓴다",
-    "image_source": "지디넷코리아",
-    "image_host": "zdnet.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yWEgwRkZ1bGxJR2tPdEQ0WGY3clQwRGJFMXYyNU5Kb25QSmhrN29PVmQ5QTdfZXN4Q3UyUWhNWUhZSjNYRlZiNndwcTdFNHpU?oc=5": {
-    "image": "https://assets.repress.co.kr/photos/f93317ad8ddbd360ea82e91062291d66/thumb.jpg",
-    "image_alt": "KT, 기업용 무선 서비스에 '앱슬라이싱' 도입 外",
-    "image_source": "톱데일리",
-    "image_host": "www.topdaily.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uTm85WTlvdHdyckE2c2h4aC1jdzZsdWEyQmJFSmh4Yl8xSU1VOU03ODZKSDFEUllhMWhfVlhHa3NsY2J3VkZzY0ZSak0xandjM2VqeGVrSGl3WnF4?oc=5": {
-    "image": "https://img.newspim.com/news/2026/12/28/2612280918340010_t1.jpg",
-    "image_alt": "LG유플러스, 통신 데이터로 부산 관광객 4201만명",
-    "image_source": "뉴스핌",
-    "image_host": "www.newspim.com"
-  },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2xkbWJkWHR4b0FLTmNvcWo1VVpQeHB5TUt0TGdFVHl6ZjNNS1djWTIwSVluWTZGb09LRE50VGNRNndqV01jcFpXd0hCNEZMR21MVDFCck9MX2JsT3B0Yy1xVndfd0VyQ0pPQWxIVlZzZExtUllzckg1OTgtLVBMTw?oc=5": {
-    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003264300342331.jpg",
-    "image_alt": "\"젊은층은 해운대, 외국인은 남포동\"…부산 방문지 달랐다",
-    "image_source": "이데일리",
-    "image_host": "www.edaily.co.kr"
-  },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjN3lMaktjOGJSOWlkRmgxalJYaTUwT3hlZHNuemxlaDIyOGZFUS00SGRjaVRYcEFNNHREUFNVR2JSblEya2UzbU92Z1MwZw?oc=5": null,
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NUXJLU09GeWU3TFNobmlKclFsR0hUQlg4ZlJLb0JXRkhNT3hHUzgyR2ljTm5XUlBScVJfdU1mVThIRXFxdnEta1M4bzFWeU9nMzRzQWRlcmgtcWR2NFVJWGNTZzlTYnfSAWxBVV95cUxNZ3pwZTFnS0wwVDBMcF9JWlRJRm9yMUFOTWpfVjNjcTdLY2hYQUxTZmZ6MjNqOHptdEk0Y3ptTEw2NDFhYnZhcHM2djB3Ull1aEN5SVNoS3g0Xzc0dFkweUZuNEVNTEFaYm9pMUM?oc=5": null,
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92cHVGQ2pLeEJTazJCcVNrdjQ3d092aEl6c3puLXpncE5QS3ZuSUtHT0NjVHpZZHVQLUNoZ3FqUFBUVmNIZkk1LWI3M2dtSk1JU0d4cEN6MnlLQQ?oc=5": {
-    "image": "https://image.fnnews.com/resource/media/image/2026/12/28/202612280923541940_e.jpg",
-    "image_alt": "2030은 해운대, 60대는 남포동...여행객, 연령별로 동선 달랐다",
-    "image_source": "파이낸셜뉴스",
-    "image_host": "www.fnnews.com"
-  },
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wM2stVlRqREtDYXpRSWx3a1A3TWVTcG9GNG1HX2NUbVBpd1hxaGVDc0VseFB4b2huQ0VDQmtWVHhNSkZZOTJjaXZnQWNuQU8xcDlsemJUT2VXazRyT2Ew?oc=5": null,
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qUS1LWFZoWjR2ME9fMDFhOWN1VHZOczhxTmZ4WEREVmhSdGIwYklMMkowSmREMDNvbjdvdHhUNm95Tkx0VGtVZ2p1dXloeHZYMVNkemVwTGpOUGdEX1FHdtIBeEFVX3lxTFBGNGl1Y09vclFXYmM0QllNTkRRSzJaaFBtS0VnMnViZW5STF9VeDQzam1YdTVoUEVoMkNWRlBTNV9FS250SFc4S25tRkRPT2JLS1VPRWNhSFNucmN4REk2OGxzdVpTMGZQWFctYmJKMVNTa3FYNDRRTg?oc=5": {
-    "image": "https://img1.newsis.com/2026/12/27/NISI20261227_0002332118_web.jpg",
-    "image_alt": "\"모두의 AI, 엉뚱한 답변 바로잡는다\"…SKT '에이닷올'은 처리 용량 4배↑",
-    "image_source": "뉴시스",
-    "image_host": "www.newsis.com"
-  },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3E2TkxDTVFtN0tua0MxUlF2SW8wNzlGR0VoUDJZeWN0UjQ4NjR0WkZ2d2ZmNDJyUE5lQjNxVFN4REtIVldQMkx2eEtrcnNDeEU4bHdIdnZZUDRIbm10UzV2WjBCTG1XTXk2WnVYWTQ5MUV0enRfc1FTZ0wwMmVCQQ?oc=5": {
-    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122701003216200336601.jpg",
-    "image_alt": "오답 줄이고 KTX 예매 확대…정부 '모두의 AI' 고도화(종합)",
-    "image_source": "이데일리",
-    "image_host": "www.edaily.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTUxtYkdtTnk3RUFBMzZKWEQtSDFXZ05DcEtDQm02ektnS3R5YUh5NTMxbTRNLVRpMl9JOFpudVNzRThoS0Q3SWlhNDVNdw?oc=5": null,
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XRXVveWxFenB1YkpyQmhlb0pvdG1tTHo2ZURqYkEwQjFGRl92RFZNMFFkX0pvMGlmczkyMFVxSkJ1eHpoMkNHMVNLYndJbmdTV2FESHRjM2swRGVYaEtZOG1QdHB3eFZ5bXFtbmUzbGrSAXRBVV95cUxPRjFURUV3QlctNnNYbFY3X19xUUYzU2FYam9hVWJTNmR0eXA0TzZYd0lISE5ibUZ0dmJrSUVMajNVelBTNzdQUmFKSldvNnQyNFVFTHBKcjFTNnhLWFFMRWRwb0VTTDFrdlpWQWhvTHVILWozUw?oc=5": {
-    "image": "https://cdn.it.chosun.com/news/photo/202612/3000000004243_504864_5757.jpg",
-    "image_alt": "Do Parents Really Need to Buy a Kids’ Smartphone?",
-    "image_source": "IT조선",
-    "image_host": "it.chosun.com"
-  },
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5": {
-    "image": "https://www.chosun.com/resizer/v2/HFSGCZRTGQ4TQMJVMU4TOOBQMU.jpg?auth=21f2c524c2caca92f7562d104da8fa6aafd921cf3df5d39086384375c48a1165&width=1200&height=630&smart=true",
-    "image_alt": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
-    "image_source": "조선일보",
-    "image_host": "www.chosun.com"
-  },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVmhxVXlRZWJIRmpEZV9VR1ppbVoyNm9JaDlmeXBHaVpaSkxDempFamtzNEV5cXRZNzZZNjlSZGhKNWpyUUFjSFdjVWg5Q0ZrZTZVMlpGOUdyRk3SAWBBVV95cUxONVFvNEwxWVFJV3Rqb2UyZ1NTYk5MSUNhcnJlOHNWWHZFYWhoMTZULThzNDI4NkZYeHRKWWhzM0I1UmVyRUxCWkhqNmxuMWxZVVZnMTJxbmo2ajhvbDJMQmM?oc=5": {
-    "image": "https://img6.yna.co.kr/photo/yna/YH/2026/11/10/PYH2026111013300001300_P4.jpg",
-    "image_alt": "유진증권 \"네이버·두나무 결합, 내년 2분기 이후로 밀릴 듯\"",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EWF9vOGljdWF1VjR6ZUlqMFJtMHRSa2pmbjVBeXYwS2JwNjBqcG9oZ2tVU1h5NjBRR1NsM2UzLTBtb2hMb19zUEdkTjhnNzVHV290dnRtQjJJUQ?oc=5": {
-    "image": "https://image.fnnews.com/resource/media/image/2026/11/10/202611101517308748_e.jpg",
-    "image_alt": "\"네이버·두나무, 합병 심사만 1년…주가는 내리막, 업계 재편은 가속\"",
-    "image_source": "파이낸셜뉴스",
-    "image_host": "www.fnnews.com"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQzl1RnpsdEdTdVBiZDNjM3NzX3lEZ3JOZmxfZjBaTnU4RGdHRnNqT2pBWHlWOFZjNzJQYWhwNjFYbmRHOWMxakJQR1R1NUN5SUpfNnc3RzNNaWUzVlRTVGoweWdHdlJMNnU1M1pSb3c?oc=5": {
-    "image": "https://cdn.korearailroad.kr/news/thumbnail/202612/235309_238622_1147_v150.jpg",
-    "image_alt": "서울 심야 자율주행택시,카카오T·티머니GO·셔클로 호출한다",
-    "image_source": "한국철도일보",
-    "image_host": "www.korearailroad.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90TjFBTGRWUUVYS0JBLXNHcHg1SW80SjFjcnhYMlJ1RlVDc3BLVWVMVF9PRlc0Y1lIWWNGa1FRTFZVejNWTmJ5ZW8wR21ONGx5eHZpX21JZng3c3FMR2lrSA?oc=5": {
-    "image": "https://cdn.emetro.co.kr/data2/content/image/2026/12/28/.cache/512/20261228500015.jpg",
-    "image_alt": "고양시, ‘고양고양이’ 카카오톡 이모티콘 2만 5천 개 추가 무료 배포",
-    "image_source": "메트로신문",
-    "image_host": "www.metroseoul.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OeXpndFR4dDRudGgwSHNYWWxMZUJBNzdtWm9sdGJjb2pxLTk4YWp0WEtvZVhVTDhZb2ZCZzd2NU1VV2JQYjJWNjRaSkFXVVExamVyaWVPa0Vidw?oc=5": {
-    "image": "https://image.fnnews.com/resource/media/image/2026/09/30/202609300949483843_e.jpg",
-    "image_alt": "카뱅, 중기부장관·금융위원장 표창 2관왕...포용금융 공로 인정",
-    "image_source": "파이낸셜뉴스",
-    "image_host": "www.fnnews.com"
-  },
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Zem1TS1BqWmRGU1ZpT290cDRIbW5BYTJQWFdLU2NuSmZOYVQ5b2Q1a295UVBYNFREOVN1TW41Z1VoSTd5ZTZybUlWcExYLV9HaHFBMHBR?oc=5": {
     "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/27/img_20261227131420_83639be8.jpeg",
     "image_alt": "올해 뜸했던 K게임, 2027년 엔씨 10종·넷마블 13종 등 신작 대거 쏟아낸다",
     "image_source": "위키트리",
     "image_host": "www.wikitree.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41SER2ZGxmSHFGWUdwczJWOS1JUDZUMnI3WlpKOXZBNThYbGw5R3NwemdYMmtsUkUwSGViWDVpSXdoZ21MbFZwRU9vQ2t6Y0JMUEhNWjFDRnk2WlZSTlZ2ejBkMDhvZw?oc=5": {
-    "image": "https://img.mydaily.co.kr/photos/2026/12/28/2026122810390673646_x.jpg",
-    "image_alt": "e스포츠, 대한체육회 정회원 승격이 왜 중요한가[김도균의 스포츠 경제학]",
-    "image_source": "마이데일리",
-    "image_host": "www.mydaily.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sRW1SZVZjZ3N4eFo5MEc0MERSRG9LWDRHTDZoUVl2QUI2REVhdDRxTUVQeXNGd2pIaWc3Mzg0V3dXclRtandmY2xYM2JVaWl2Qno4dFdZZlpEdDRTYlBWSzNXOGtvYUxGN2fSAW9BVV95cUxNUnRrZlJ2eS1hWVZUbXdIQldoSlZYOVhYQVhQVEFqRFdsSURmcktvLXA0MXBCNGtUdDlzSmFUTUdKVlRSZEJIT2tXckpaZ1VrUmROZlEtbFltZlJrZlhZLW1kMWpWMi1ERnY0bGNFYms?oc=5": {
-    "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122714500396435_6.jpg",
-    "image_alt": "\"너도 AI 비서 써?\" 연말 투자 열기…피클·달파에만 1450억 몰렸다",
-    "image_source": "머니투데이",
-    "image_host": "www.mt.co.kr"
   },
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zbC1HZU9rejlaVWh1MURTUU1QSEp6M1dWSlhiVnlCNjlFRG9JZWp1MlktQjktSDd3RHE4R3Q2ZGt1V05MZFk4dXJkTGhiLXR6OGJTNV9QczNKZXk0ZGh2WmdrU21oal9a?oc=5": {
     "image": "https://cdn.jabon.co.kr/news/photo/202612/10628_28497_3557.jpg",
@@ -388,65 +128,17 @@
     "image_source": "자본시장뉴스",
     "image_host": "www.jabon.co.kr"
   },
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oVXFhN3BucWZHOU9UU0FDc3dpUjJhMkxwcGJudzhQT21UY29ZX21BR3VzVE1jTWdxRWM2MjZmRFVoMURfSDVtSWVoUHR6b2d2QjNMQXFIN2ZSQzZt?oc=5": {
-    "image": "https://www.anewsa.com/news_images/2026/08/17/mark/20260817124657.png",
-    "image_alt": "넷마블 주가 상승 중",
-    "image_source": "아시아뉴스통신",
-    "image_host": "www.anewsa.com"
-  },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PV3oxTHd1MTJRSENRa2piZm9sQVJ4SE1nWmQ1Vlp4Z0Zja2tPc1NJZ2lvd1dLcGtRTHZlMkMzUlUzVUk1QkpUbHlXOV8yX2ItQnc?oc=5": {
     "image": "https://cdn.coenworks.com/Files/4/News/202612/8821_20261227140739583.jpg",
     "image_alt": "넥슨·엔씨·크래프톤·넷마블, 신작 공백 메운다..내년 대규모 라인업으로 성장 모색",
     "image_source": "한국정경신문",
     "image_host": "kpenews.com"
   },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wbm9tSy0zdWpzblJiaUJpTHJ1VmJQVklvXzRUWW5na2Rwanhla0xYb01mWTVnb2J5Y0VXV1JKckE2N3llalViZGpNTHl3X0tGUHV6Z1EwZG1Ic21BQWtTN0MzWklCdkQwRUE?oc=5": {
-    "image": "https://cdn.newsq.co.kr/news/photo/202612/501493_581299_4318.jpg",
-    "image_alt": "출시도 안 했는데 굿즈 완판? 엔씨 아스오라의 저력",
-    "image_source": "www.newsq.co.kr",
-    "image_host": "www.newsq.co.kr"
-  },
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DOElZMWE1bldIMmo5RVNaamFuQXkwX2F3OU1rdDEtdFBNTVV0aVJ3X2RUTEtSazc5SEZaQWpXSnpYX0V1NjdDdTJETVhRYzVTYVRKZUJn?oc=5": {
     "image": "https://image.zdnet.co.kr/2026/12/28/f89682ebe57730e14b99e925fc05d29f.png",
     "image_alt": "VR챗, 출시 10년 앞두고 스팀 동접 약 9만명…애니 가상 공연 당일 신기록",
     "image_source": "지디넷코리아",
     "image_host": "zdnet.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yS1BiM2RldHg1OGRKMVF3WnlTdWR1ZWp3ZG41Nk0wMFlzWlBkcHJ1RnBWYkJxdjduZlY1TVRjMVFoRnJsX0pHNkVOMmFUTFk?oc=5": {
-    "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/22/08bd27a6d7ea4e4890b775fd757f4fad/thumb.jpg",
-    "image_alt": "[게임사 차기 리더십 점검] [컴투스] 송병준의 확장 전략 손질한 남재관…이젠 성장 입증할 때",
-    "image_source": "딜사이트",
-    "image_host": "dealsite.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ma2JSMGRqdlFzX0FUTXdtbkxPdjFPeGNzUVE5MWdJNno2SkhXdjJ3UjZOeENqdlk5SjFfdnR3cGJLOFg3VlJmVUxnVTQ2N1FvQnl4WlJpZk9LYzNxX2thTDVYektYcXA3M0hzWA?oc=5": {
-    "image": "http://www.worktoday.co.kr/news/thumbnail/202612/94470_136034_2524_v150.jpg",
-    "image_alt": "[업뎃 브리프] 넥슨, 마비노기 영웅전 2027년 상반기 로드맵 공개 外",
-    "image_source": "워크투데이",
-    "image_host": "www.worktoday.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lMVXNlMm1mdVIzVjBQWkpGbFRtSXJxcXVPdFlGZWZmMksyZHFDNzZFOFZRVWxkMlhQUkJMQnNjeHlKUkpITWRsTFlXdUpsem55U2wwYzlTclBjMGpLV203NzJ3bmhDV0YwLWpfSHl4UzV5YmlEVl9zZnVjcEJRTUc5VDdvOTdVVTh2WkJJT04?oc=5": {
-    "image": "https://www.chosun.com/resizer/v2/GFRTIN3FMI2DOMZXGI3GMYTGHA.jpg?auth=42e736a5d146cff61ca896134674bcd8388e22b5cc602c2b27bcfd2f9a0621d7&width=1200&height=630&smart=true",
-    "image_alt": "공소청, ‘하이브 부정 거래’ 방시혁 하이브 의장 소환 조사",
-    "image_source": "조선일보",
-    "image_host": "www.chosun.com"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tZEd6MFVPUUdYdThiSTYwcm5GXzkwYUpQcVU3QmlKckl2eDRFV0p4dWNwY21iTHVoUGtqcEhNN1hpc0xrNXVEZzRWWWdKQ0E?oc=5": {
-    "image": "https://cdn.wowtale.net/wp-content/uploads/2026/12/20261228-camphive.jpg",
-    "image_alt": "AI 전화 응대 캠프하이브, AI 직원 ‘콜메이트’ 출시",
-    "image_source": "와우테일",
-    "image_host": "wowtale.net"
-  },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PMFRHS1daYVJ6VnNGT1B5Z0EyaGlVTEM0ZHhNR3g5dE1kNE9SdWtMeEFkSGhHeXltV3BJMXBHOHZIOWFvYjJ6TG85eU1VRmwtWVR0MS05cnlrejJ5MEJpQdIBYEFVX3lxTE5PMFRHS1daYVJ6VnNGT1B5Z0EyaGlVTEM0ZHhNR3g5dE1kNE9SdWtMeEFkSGhHeXltV3BJMXBHOHZIOWFvYjJ6TG85eU1VRmwtWVR0MS05cnlrejJ5MEJpQQ?oc=5": {
-    "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222082000005_01_i_P4.jpg",
-    "image_alt": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93b2h5dHhFRTc0dlVuTi1uUFMxWHJUbWxKbEY4Qk9qdHNoSEhrMEpIRDdvLWEtNVJ4SWhHb1VMYlF5WGYzS3ljTlpIVlJENzQ?oc=5": {
-    "image": "https://static.inews24.com/v1/fd0a9ada2f1397.jpg",
-    "image_alt": "'SM 궁극의 신인' 익스틴스, 1월 11일 데뷔 확정(공식)",
-    "image_source": "조이뉴스24",
-    "image_host": "www.joynews24.com"
   },
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LM3FHZlpUMXVkTzkwSGhzbmRxam85ZXZmU3AxeXo0WHE3dE9QSHNjT0JLcG9CeUtiTXV5NlQ1RWdRcEM0ekpYOXpKeXUzSWI3NjZhMFNEZ2djSmPSAWBBVV95cUxQQWlHdWx5WTVRV3RFLUxpNzJ6eHA1cWx0cTFpQ0dTazRfOV9SaldpYzIzQ2hwTnowZzd3b2IwWEk3TUxnbVFNc2ZRQkdNYlJOeWFydU9nbHkyVU1YYWFzMHk?oc=5": {
     "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228048000005_01_i_P4.jpg",
@@ -460,13 +152,6 @@
     "image_source": "마이데일리",
     "image_host": "www.mydaily.co.kr"
   },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01WU8zTUUtT3NSU1dVOGo4OWJaWHlaSTI5bVQ4MkJqakg4UVBvT0dENUcteF9RZV9LcDNOWkxGdU9XQjF2Y2JQYkZJREJUN1lxcFJiakhQS0Z4ZHfSAWBBVV95cUxQSlBBVVMxNTk5V3h5TXRJSy03cVlRWGd1SFM3S2dhRlViTGtmaVJKUFhmU0M0RW1fMkVNY0VpRXFmTTBKZU9DRUkzT0JRTV94WXVDSHFvMkZrYU90WHNzRFM?oc=5": {
-    "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228027900030_01_i_P4.jpg",
-    "image_alt": "'올영라이브' 매출 연평균 87% 성장…콘텐츠 경쟁력 강화",
-    "image_source": "연합뉴스",
-    "image_host": "www.yna.co.kr"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XU3lhZUxVNkV5NExpUUdIYmE5UnQxSmt1Um9jSEYyMk00YlFKbGsxdEZMRjFVODJwMVJBSXFMc1FFQWxYVTkyMlRGOUZCdw?oc=5": null,
   "https://news.google.com/rss/articles/CBMickFVX3lxTE4yR3N6cEJqVTg1b3ZkdWdWdnBudWJQRlpQei1zSVNpRVdvdzFCMzVjUXJYUmFIaEdQQWdLSUVicTcxYW0yOXdNWm11N2I1LW1FcU81S0I3YzI4cVBsckFOQllhcW0wS2M0Mnc0bHAzdTRNZw?oc=5": {
     "image": "https://cdn.topstarnews.net/news/photo/202612/16306104_2123478_1418_crop.jpg",
     "image_alt": "콘텐트리중앙, 시가총액 300억원 미달로 관리종목 지정 우려 예고",
@@ -493,8 +178,261 @@
     "image_source": "매드타임스",
     "image_host": "www.madtimes.co.kr"
   },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlZwSnJjVVlEME8xbWlVTXp5OTZwVExZaXhlUjJqb3dIZjZpT29xdXVWdzZWU2ZVLVIzUElkdVpCYXRvdjdyTlkyUjhDcHlGTUpaMFNKemNVTE1SS01JQVdfQmJOT0gzYkhkX25uZmJNNHF6YllVZzdPc3FCT3pVTjMzeWNMWjU1RzBSRy1EanhISHFFVjJqSXpYR0pJNkxqSVc4VU5GczNVak0xcnZN?oc=5": null,
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIYW5PV3o5b29saXZlc2VVQlV5dlpRZzI0TTZ3SVFYRHVjUDd1ck41RW5LU3RySDB3RmxHTjRLSF92QzlvUmFNNWhqOVBNakxzS0VMZXViQmFqNXFPZlE?oc=5": null,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GRXYwSEpTTC1JUndmYUd3eGZZeHJIX2dTYTdHLVVJM184TDlpb1hXWmwzRmRGaWVhd1d6cFFpNHB1TkVjSWxoYmdZRmY2UWtRbDU0?oc=5": null,
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Jczl3WHM3dFpaVUd6cTd0LXpMOU81Z1VBRkN6djlsU1FXU1phRkxKYTlIVllZWERzTGJGTzZ6RGFpUEhpdklodVZlcXRuMjhtWTFxQ3paZkVDaGlzWWZFazBfYTQzWUlP?oc=5": null
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Jczl3WHM3dFpaVUd6cTd0LXpMOU81Z1VBRkN6djlsU1FXU1phRkxKYTlIVllZWERzTGJGTzZ6RGFpUEhpdklodVZlcXRuMjhtWTFxQ3paZkVDaGlzWWZFazBfYTQzWUlP?oc=5": null,
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWDVnYU1tUi1jSGFaU3NTbVpsMWNUX2thWUJ0U25Gekp0bUhrX041Q2p5U2g2OUNqWVpzV1V0cEVlVXRjRE5vaFYzUUVISm0xcFN6WkMxMVB5ZFJPekhIZG9Qbjh0SDl6ckRFYnVDSWlkbGctQlHSAWZBVV95cUxQelRlY0xKUmp3YTdrenNqQ2tjNWxHWGcyeDZUdVNHRkZyUGNjY0pnMXFaSVNEeTRuaEp5ZnZ1Uno2N2RPVFlpY2FNbmI1TWhwLUgtWl92NXBndG5PNTRlSWEyalJHQ2c?oc=5": {
+    "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135282684.2.jpg",
+    "image_alt": "연이어 인정받은 ‘심플랩’ 성과…LG유플러스, 대한민국브랜드대상 산업부 장관상",
+    "image_source": "동아일보",
+    "image_host": "www.donga.com"
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50SW5ZaU1XelJJZFFzLWVXYWdmbjhBRFNPbHNRU29OU3I0TW8yYmh3ZW1TUW82WE1nb1RJTFp1LTdna20zOGU4OHVHNVVNYTZkWjE2LUFBc0Rwd3AzUWJ0YS1FVG5pZUJ1?oc=5": {
+    "image": "http://www.dailypop.kr/news/thumbnail/202612/106324_175584_1934_v150.jpg",
+    "image_alt": "LG유플러스, 부산 방문 분석 공개…1~10월 방문인구 26.2% 증가",
+    "image_source": "데일리팝",
+    "image_host": "www.dailypop.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wY3ZPRVhuZjZkRGhLRm9ZakVJaVM4WkxTTW92Q1VlNHFpc3kzUE1kWms5dnpiLU5QVTZOSkhNXzdtQVBNRVV4cXFNVWRycTZMaS0xeTg4WnpHTndJeno4RFY0UEtwWU0?oc=5": {
+    "image": "https://cdn.eroun.net/news/thumbnail/202612/100780_159500_1636_v150.jpg",
+    "image_alt": "LG유플러스, AI 네트워크로 연말연시 통신 품질 지킨다",
+    "image_source": "이로운넷",
+    "image_host": "www.eroun.net"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tSkROYnJMOTM2UEpfajhPLWpkcm9NOWxkazBwN2wyQ3hNdm5Zc0lGakUxbC1KWUo0dDgtN1lqVDJRV04wZ2xLM25aWU1ybW5xQkhyZWptRjdLY1RDUE1mR1pydWo1UQ?oc=5": {
+    "image": "https://cdn.thelec.kr/news/photo/202612/67500_53050_183.jpg",
+    "image_alt": "삼성전자, 스타트업 15곳과 CES 간다",
+    "image_source": "디일렉",
+    "image_host": "www.thelec.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaENQa1FVNEluVkVXZEF4S2RmS1hwMDEzUV9CZEpmM3RyeUk2b2R6anllZFZlVlFHU3p2VTRJZURNcWNlU0t2RFYyQVpsVkE5cFJZdXpFai0tRmpEMk5HYmpLeHUwbWMtUGJ3U2dCZXFiVjl1VG0zV0Q2LWtNTmFkMDMzTThSd01V0gGcAUFVX3lxTFBUdUI2cEdvU0wxWnhPUnJ0MVJIT3FDZEgyTUhtVHBCMDZpQU93cW5aS2dfdGRnZGVqXzRndTJ4RkpwZlpyRkZxNVlrTlR3RG5tbUFPSFd3R1p2emgxUnAzMUtVSGtZUXBlcFZ3RG5zeDZBd3FwQnJuNndrNmRJaWJYWWp3cXVJNUE0eUhwN1BsWHZZTDNqT1RRUk1uWQ?oc=5": {
+    "image": "https://biz.chosun.com/resizer/v2/MEYTIMZWHBSDENDBMVTGEZRZMI.jpg?auth=99b5437ff2d09c97b4d8d1def511a1f45a4e8311e00633474a91ed8f55f519c2&width=1200&height=630&smart=true",
+    "image_alt": "교보證 “삼성전자, 4분기 영업익 126조 전망…목표가 50만원 유지”",
+    "image_source": "Chosunbiz",
+    "image_host": "biz.chosun.com"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RekpKOUl6NTRSSVpYTE9pUG5JLU5jSnhyTnpib1hQanNkRzRnNHlKbHhlajJ0RUlBUDVHVW94WnFWb05ya3cyQUZCbXNhQ1owRldvZXoxRXNYZkdD?oc=5": {
+    "image": "https://img.newspim.com/news/2026/05/21/2605211150573740_936_tc.jpg",
+    "image_alt": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
+    "image_source": "뉴스핌",
+    "image_host": "www.newspim.com"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VTlEzdThQeFlFMWM5VmVxVnJ5R0tFTko1d2EtZG5tbHU4NHlFQzZzV1Jqa3FEcjd1Q2ZBVHpMOEItanZYMFA5LUZWZmZubnc0V1pJVTBFZkVWRlU?oc=5": {
+    "image": "https://img3.yna.co.kr/etc/inner/PR/2026/12/29/RPR20261229001000353_01_i_P4.jpg",
+    "image_alt": "KT, 청년의 2027년 응원하는 'Y아티스트 럭키 캘린더' 공개",
+    "image_source": "연합뉴스",
+    "image_host": "www.yna.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kRUt6VmRGeTdnN3RlTkJPdG55a3pmbXpfZzRVM3ZSUy1zWXRzNUVaY2g3LXFjU3l2SWZ2UDhrSFdwbF95M19KLVdMQ294TkMwSUlOTGdPZVpCVWR4VlJaUnk3MGdJZnli0gFsQVVfeXFMUGluLVhuMGZSQ3RpMWExQ3NXWEhka3FYU3QzZ29XanJLY3YxaWk5RUxaS1ZCMjdGYi1IWGV6Vk9YOHprcUJsYWdxMzhmcWFvTlgwai1XUWFBVENFSllnNExMcDdRbHpvWUNUX19h?oc=5": {
+    "image": "https://cdn.bloter.net/news/thumbnail/202612/682585_298694_1036_v150.jpg",
+    "image_alt": "KT, 스마트폰 한 대로 업무·개인용 통신망 분리",
+    "image_source": "블로터",
+    "image_host": "www.bloter.net"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMNDVsOVFBRG55S0xlQ0tYTTB0WGdZOEVkX0NMWXNqRkZKNmRPQm9QUjRVRkM0Y0UxbDhhVkc1RDBVV3oweER0ODJzVEpXUQ?oc=5": {
+    "image": "https://img.etnews.com/news/article/2026/12/29/news-p.v1.20261229.7dcc81fa3ec34f72aa2ba66222aad041_P1.png",
+    "image_alt": "KTis·왓섭, KT플라자서 구독서비스 원스톱 관리 지원",
+    "image_source": "전자신문",
+    "image_host": "www.etnews.com"
+  },
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UcG1ZV1N4WWF0ZDBLTERHWEZUYkZhRkRHMEVDSXdELW53TElsUG8zendXLW1YYTNzWFQzY042MFdGYTV5d3NnSg?oc=5": {
+    "image": "https://news-static.sktelecom.com/wp-content/uploads/2026/12/SKT-AI-%EA%B8%B0%EB%B0%98-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%9A%B4%EC%98%81%EC%9C%BC%EB%A1%9C-%EC%97%B0%EB%A7%90%EC%97%B0%EC%8B%9C-%ED%86%B5%EC%8B%A0-%ED%92%88%EC%A7%88-%EC%A7%80%ED%82%A8%EB%8B%A4_1_PC_1060x685_FB_1200x628.png",
+    "image_alt": "SKT, AI 기반 네트워크 운영으로 연말연시 통신 품질 지킨다",
+    "image_source": "SK텔레콤 뉴스룸",
+    "image_host": "news.sktelecom.com"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ib0RGMTdfakY0dXVoT3ptRndybVc4WjBWQUJwRWxNX1o2RHhxd3VhMmxtSjlOanBNRjl4UVpyQTJkUUpEZXo5U2VTc2hlbUpWWFRHV2t5ajBwTnJRQnA4OXFvckFKZw?oc=5": {
+    "image": "https://cdn.press9.kr/news/photo/202612/91140_201183_4958.jpg",
+    "image_alt": "SKT, 연말연시 통신 대응체계 강화…특별 소통 대책 가동",
+    "image_source": "PRESS9",
+    "image_host": "www.press9.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UYXZNNEJsZnN0ZGFwbHY2cXdVLXNPQVJjR2dhYjF2bVE4YkJoVEVEQ0hCbnNfNVhRMWsyZllLRWRXOXdkdUNqQVYxQlJUbXF5NjBqenNMb25mT2xQTG5YSU9MUnI?oc=5": {
+    "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/29/sentv20261229000025.jpg",
+    "image_alt": "SKT, 연말연시 통신 대책 마련…AI로 트래픽 실시간 점검",
+    "image_source": "서울경제TV",
+    "image_host": "www.sentv.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SlJPMlYwVDFFSkNlaml1a282MzBHV1NhZ2dnVWRxUlZuTl84M1pTeUJZMG54WURwWnRfeWVQeWJKOHJYei0wQTBwNW1OSXEwcFpPTHB4Wm1fSnJPZm5ucNIBYEFVX3lxTE95SlJPMlYwVDFFSkNlaml1a282MzBHV1NhZ2dnVWRxUlZuTl84M1pTeUJZMG54WURwWnRfeWVQeWJKOHJYei0wQTBwNW1OSXEwcFpPTHB4Wm1fSnJPZm5ucA?oc=5": {
+    "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229067300017_01_i_P4.jpg",
+    "image_alt": "네이버 D2SF, 피지컬 AI 스타트업 '오픈그래프랩스'에 투자",
+    "image_source": "연합뉴스",
+    "image_host": "www.yna.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2R1RQSnBXZ3QyVWhMbVE4OUVkVWNhOWJFTlZkanZwckZaUHVheEViVDY3TVJKcG52MnVMekZBbE5EMkR2UlFaSFFuWWNVNkJRZE44TWY5YWxwUlXSAWBBVV95cUxOOVlLTDFuRXozN2dRZGZSMURvSnZfOThPeXh4N1ZGQWNPTGxYMWkxOFFFckVud1FfYnZsNEVaZVZTMGNDQ2x5T0xWbm1sZ2ZqdUlyc1ZuUnlMZTRHaU1weUY?oc=5": {
+    "image": "https://img0.yna.co.kr/photo/yna/YH/2026/06/08/PYH2026060818100006100_P4.jpg",
+    "image_alt": "양띠 주식부자 1위는 네이버 이해진…100억원 이상 보유 74명",
+    "image_source": "연합뉴스",
+    "image_host": "www.yna.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yaE8wWGxacFI3YnhaampTam1FNEkzRTNoZkozcVRyZnNoM2VJYkQtZUE5S2dwMTdwbWdtN2dQZ2xxR3pRREQ2aTlNcnh1U0V2NlFPdTItMmp4ZEFOTXAtZ9IBeEFVX3lxTE02SlBFY3N1Nlg0WVdHazNXMXJxbzRMWmtXUklBb3NWZ2pFc19TNVcwM0tSNGtVdW1XbmFnWmx3RWZ4OVVoRkdtWE15YTZZc1pYb2N2czlqd2Jjb0tYWE9TUkhONTNRSEZzTnhOZGI3SDR2a3NtNU1JOA?oc=5": {
+    "image": "https://img1.newsis.com/2026/12/28/NISI20261228_0002333712_web.jpg",
+    "image_alt": "네이버, AI로 매일 글 100만건 분석…저품질 블로그 노출 96%↓",
+    "image_source": "뉴시스",
+    "image_host": "www.newsis.com"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMnhMWVE3aDR0cWJOVFZfRzBaU0tyaWIzRmdTRFJBX2RpcVozaFVFM2JnQXBjdXJ4M01DRXdYaVAzUDAwMzRCMV9OVW5iVkFDNENfUWhxMm91bE1RWGUtbGE1NmY0VF9FcVBVNQ?oc=5": {
+    "image": "https://cdn.dailysecu.com/news/photo/202612/210575_211720_4732.jpeg",
+    "image_alt": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+    "image_source": "데일리시큐",
+    "image_host": "www.dailysecu.com"
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uM2hBLUdhTzZzU19OY3Vqd3JoODV0WC0tNzdNWXkyS2p4REVzUmtGVDk5YXJxQkVSdHBRNnlfazdxc3F2Mm5MZmRQWnVoa0pOLUJ6SE93?oc=5": {
+    "image": "https://t1.kakaocdn.net/kakaocorp/kakaocorp/admin/news/bf5f0c7401a200001.jpg?type=thumb&opt=C800x400",
+    "image_alt": "카카오, AI 시대 실전형 개발자 키운다…‘카카오테크 부트캠프’ 5기 시작",
+    "image_source": "카카오",
+    "image_host": "www.kakaocorp.com"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tQWhoZmVSNW1YNXRDZzNLN0d0cVZRajBqNmV6QnRjWUV4M3ZOT0p0cVJ4TzVVVGFJdGNqZVJzRFRNWVlIMVFINmdGNWxEdw?oc=5": {
+    "image": "https://img.etnews.com/news/article/2026/12/29/news-p.v1.20261229.f5b3fc1e1c4c4686b741a97e01651a02_P1.jpg",
+    "image_alt": "카카오, 실무형 개발자 152명 육성…부트캠프 5기 개강",
+    "image_source": "전자신문",
+    "image_host": "www.etnews.com"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSDZqRGotajF5ZmMzX3FJLXBXTkN6MUtXVFV3R3l2T2xiZ01rX2JFMlhMSjNjQlcwOG5weTFPcjN2R1o1STRDeHBjSlYtUVc4RzdiS1R4TmpTeTTSAWBBVV95cUxNQk0xT1k1YmlHbzl5NGVsUnRCakpDX2U2NTlrTFQ5LUZzRHN4TWgtRGUwM1JONUhfZllPeVZ6OXRic3ZmNGF3b2hyRnI3OGdKWjZTZm10MDlWbmYyYXoyTGs?oc=5": {
+    "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229083000017_02_i_P4.jpg",
+    "image_alt": "[게임스냅] 크래프톤, AI·게임 개발자 양성 '정글' 교육생 모집",
+    "image_source": "연합뉴스",
+    "image_host": "www.yna.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03YzUtTV92UmhmVzR3ekhlb0d2QnBLRTJFY1RtQmJnQ2VWYzl3VFhDaFFRQ1VSUnBQS1YycGRsSnlyT3NKNnlYdFRGYmVzVWpBRUFPZTdzUUgwYVBD?oc=5": {
+    "image": "https://img.newspim.com/news/2026/12/29/2612291031187220_973_tc.jpg",
+    "image_alt": "크래프톤 정글, 2027년 상반기 교육생 모집",
+    "image_source": "뉴스핌",
+    "image_host": "www.newspim.com"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0ViS3N2cXpueDJSdDdTVzk1MGUzQm9XbFBGOFpKWkx2dDU4TFRHWnVub3NhWHhWU1ZxN01HeFFLUVdsRnpxQXl4S1llSGJQdnNyZWFCOGxoTm5wMzcteHZhWFh4R3JxQldzQVlTOFVrUG5JUWh5NEtIN0ZORGZjWA?oc=5": {
+    "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003447200361471.jpg",
+    "image_alt": "크래프톤, 배틀그라운드 넘어 IP 플랫폼으로…목표가 40.8%↑-대신",
+    "image_source": "이데일리",
+    "image_host": "www.edaily.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EdHd4YWVGOUxrYnVDemtLVDdkb09Zc1FHMGt4eENmTm54WEdkSmo2UHZhSjJKU2lfckljenE2dWFvT2lqS1JSakloTUxlQUNWcEQ0R0ZyS2s0QQ?oc=5": {
+    "image": "https://image.fnnews.com/resource/media/image/2026/12/16/202612161019057988_e.jpg",
+    "image_alt": "K-OTC 거래기업 130곳으로…넷마블에프앤씨·대양제지공업 신규 지정",
+    "image_source": "파이낸셜뉴스",
+    "image_host": "www.fnnews.com"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PQi10NnlCVS1tYXEwbC1sczhsLWlzbU14VHFmVS02OWtrdmZtTjVLelZPc3VnQlhidUZicUpqSEZVMkg3YllGM0xZYWgtdDRvSDZUaTRSTV9LQ3haRmtUWm9BcXlBeFRQYmc?oc=5": {
+    "image": "https://cdn.ggilbo.com/news/photo/202612/1201990_1055744_218.jpg",
+    "image_alt": "엔씨 10종·넷마블 13종… 기대작 총출동, 2027년 게임업계 판 바뀔까?",
+    "image_source": "금강일보",
+    "image_host": "www.ggilbo.com"
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Za0t2Z0J3MXM0VzFCMVZWOHJPS0dpSzJRd1AtTG9rWDdERUNtZGloUFVEM0p2NTFrWjRPOHVnNUdIZTZVeGppRHEyT25MYlg5SmlfOU13?oc=5": {
+    "image": "https://image.zdnet.co.kr/2026/12/29/641ff84dce982d201d3188493eb26861.png",
+    "image_alt": "10년 넘긴 장수 게임, 무엇이 다를까",
+    "image_source": "지디넷코리아",
+    "image_host": "zdnet.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mdks1bExGMzRfQXRCcDdJQXd2cGNSanAxWlJuWUNSZV9jMHU5cFVUdUZidnR6bzVhaHJhdE1zUF9hOUFLckFPNVlDRjRTSVZWZDhrRVU0M0VJd1M1M0JJa2dQS0UzVFRZZExwUjE0dw?oc=5": {
+    "image": "https://cdn.newsquest.co.kr/news/photo/202612/307889_209499_2053.jpg",
+    "image_alt": "컴투스 ‘서머너즈 워’, 고대 전설 룬 직접 만든다…내년 1월 24일까지",
+    "image_source": "뉴스퀘스트",
+    "image_host": "www.newsquest.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwa2VtSEM0T0VJeFVyOU5rOUZRYXY5aFFvd3luaTRlZ2c2RURzNEZmV1V3ZVZ4UFlLZUtHQXBOMVVNZlc3WlZIbkpuUUpYbTJVY05RZ3FCVDltQQ?oc=5": {
+    "image": "https://image.fnnews.com/resource/media/image/2026/12/29/202612290849435636_e.png",
+    "image_alt": "경총, 청년도약 멤버십 기업 11곳 사례집 발간",
+    "image_source": "파이낸셜뉴스",
+    "image_host": "www.fnnews.com"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUtRbzBCeU11WUxyVzlNSTcyQi1hUDdidHFBWFd5MmxxWGtfTFR1UXBqRU94MmJodjJWRFdocTVlTzRMcXhRcmZteUNWQzlhNjNEQ0VPZko1XzBOTzVZYk8tWE5pdU51TXhJRWpCSnRMSHhsU29aUWd1V1FDWmcyVWdIaFE4eFJ4dWdGU3U3bw?oc=5": {
+    "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTA0/MDAxNzk4NDE1NjgwNTU0.rkdXc3tuqeEfcB1SUs-RgaEb0zOEJyL2-_IJgnewOMEg.UZ5W7aAgXq9ZhXmOqfmjAmQSWxhVqrmgbLvYQOGl0hog.JPEG/thumb_%2811%29.jpg?type=w2",
+    "image_alt": "[게임사 차기 리더십 점검][컴투스] 게임 중심 포트폴리오 구축한 남재관...이젠 성장 입증할 때 : 네이버 블로그",
+    "image_source": "Naver Blog",
+    "image_host": "blog.naver.com"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hLTJ4ZXhNdjhuR2R1VlR4YnBJTFNZY2J2eGpqLU5WLUpIeGdZaGRkT19ZRTY1blFJWEtGUHpIdm1jOWlwMGxjVmpNNjJYUQ?oc=5": null,
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwV3MxZzVhR1ZqZ2o1eC1UTlVUOHVkT3VFU1Y5NTZ0QkxvNWI1MzBuM2NLOVZsWDc1d1pKZEsyZ3E1bVdaSG9kak42cThfZFBqR1dWbzhscm5meG1LRW12TDFFQk0zN3Y5NmfSAW5BVV95cUxPX2Z4dHpRUjZ3eHphVGNzaHVDcGRaQVhKLUlsTkxEcFJQZjdTWlFheXlRbkcxVHFoaGJJVFoxV2Z5dk9KWnNmYUNFV3pPTjZkakczSU0yOXgwODZ2Z0lYNk1BVFlhLTg4OVRWa003dw?oc=5": {
+    "image": "https://cdn.00news.co.kr/news/thumbnail/202612/109127_246795_5939_v150.jpg",
+    "image_alt": "28년 이어진 리니지의 힘…엔씨, 2027년 글로벌 승부수",
+    "image_source": "공공뉴스",
+    "image_host": "www.00news.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DRlh1NjhpVHdwRktreXBlZWJVaUxBNWxTNTZUNkFPUEpPbFlaVmlySkFZa3FZX2VyU2wzRHBnUF9NTmVkUEVuUUZnNFVaWWVWenoxVjRRcjYxUjNLYUJTQk1VeVFZQXZJ?oc=5": null,
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41NGdJY3NfZHBFZGxyWlk3dHFhVnloZDNiN01rR3dialAyNWZNQTludVJ5UjNvZWFIc05xMmVVanRpYkRNTHd6YVBwbVZNWllPUXhlQ0VTbzdYT1AxUmlMRg?oc=5": {
+    "image": "https://cdn.emetro.co.kr/data2/content/image/2026/12/28/.cache/512/20261228500731.png",
+    "image_alt": "엔씨소프트, 2027년 초 신작 10종으로 본업 경쟁력 강화",
+    "image_source": "메트로신문",
+    "image_host": "www.metroseoul.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHRWI5LVgzMXktQXhVMk5qb2xrWTdiXzlnRkhSai1rcF95NVhwSGNreDkwYmRmNWJQLUFyVXVTcHphdHpUdW8xYW5MLUJEV29EajRqVEpYRjhyY2QxWTRyS2VadjJILVVKcnNLSQ?oc=5": {
+    "image": "https://cdn.speconomy.com/news/photo/202612/421380_417671_2737.jpg",
+    "image_alt": "하이브 방시혁 의장 공소청 출석…2631억 부당이득 의혹",
+    "image_source": "스페셜경제",
+    "image_host": "www.speconomy.com"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6aGFfdU9YX1Y2dFFqYUR1S012NEpnY2VPeVJzT1kyc0pyOGx2S0FtZmNtUVlsbnZkejFuaXlCU0lfS044TzFsS0pWUnZHcVdUNDREUEFtY09nb3FqajFPVzRkYjY4eVU?oc=5": {
+    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43449_65147_3127_v150.jpg",
+    "image_alt": "AI가 걸고 AI가 받는다…캠프하이브, 전화 응대 AI 직원 ‘콜메이트’ 출시",
+    "image_source": "인공지능신문",
+    "image_host": "www.aitimes.kr"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Q3ZmWkdqQ05YR1VmWk0tcVVJVjdHaERoWFFoSlZyWk5Db09lTlduSVEwa2pydHNMS3pDd0tYVHpDSEEwREZMVEtLalVCOVhnZkZmeG01UHNMbmNEaUo2aktReDlmUmx3THlhUVhXMmRFd1RfVUHSAWZBVV95cUxOTVVGRWFyV2FaNnVyRDNrTmI2aWZHNkQzd2R1MzVFMXA2SUNtTXpIS0pBZ2Z2N09KVDMtNkNFWUhoV0k0UEdKS0tOc0tocVZKamdfYUJBMm9fUWl0VkVsZFZFTElac0E?oc=5": {
+    "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135277728.1.jpg",
+    "image_alt": "공소청, 방시혁 소환조사…하이브 상장 부정거래 의혹",
+    "image_source": "동아일보",
+    "image_host": "www.donga.com"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lX0VUZWRzM2FjMU9WTF85cXRNdGdWbFJYNmdNZkRNckgzSkVfWms2eGJPaGRHTEcyQmdBVW1vYjh5Y2ZUOFVxalVPRkN1dw?oc=5": {
+    "image": "https://img.etnews.com/news/article/2026/12/28/article_28145145622509.jpg",
+    "image_alt": "SM 新 보이그룹…익스틴스 1月 출격 확정",
+    "image_source": "전자신문",
+    "image_host": "www.etnews.com"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFByR0xERXUyUUxvYnpCeEszN0o1YUVCcG9TY2RCcjI4MmJfcE1FU09lSTBMRFczbThOX0lnYW9QUDN5dEh3Y0FWb0xIX01uX0U0X2J0SHVqbEhucVpOSkpTT2QwSTcxMUt3MEZaOUNn?oc=5": {
+    "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/28/135280025.1.jpg",
+    "image_alt": "슈주 예성, 솔로 10주년…27년 3월 앙코르 콘서트 개최",
+    "image_source": "스포츠동아",
+    "image_host": "sports.donga.com"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KajQ4OTZtZEM5eWUyaUN6XzRFSkxnN2xuSDdGaFpuLVEtd3I2Z3Q5RlRrZ0JpMUFwXzRERnFGclI3V2NqMFk4ZHFfakZOOERlSHZGbkk4RllBNlo2VXFUWlhLT2lhSVMxMmUyakdYYi1tNXVCOFlaWGJNR1RxZw?oc=5": {
+    "image": "https://image.brandbrief.co.kr/site/data/img/2026/12/28/2026122850275_0.jpg",
+    "image_alt": "CJ ENM, 국내외 광고 시상식서 12개 상 수상… 종합 미디어 솔루션 경쟁력 입증",
+    "image_source": "브랜드브리프",
+    "image_host": "www.brandbrief.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80T2FMb1ZmY1ZRRDh3bEFWWHpoZVAzZEhFdHUtV25Jb19ZbkFqa1dNU3FCOGEza2VKTnNqV3pSejdJaWVXb1d0NDEtMUJQSHRRUWNwWkJyS0g2ejBDdFNXeEZGVTQtbFRTclk5bW1B?oc=5": {
+    "image": "https://cdn.s-journal.co.kr/news/photo/202612/46790_58218_5828.jpg",
+    "image_alt": "CJ 올리브영, 라이브커머스 매출 연평균 87% 신장… CJ ENM과 콘텐츠 경쟁력 올린다",
+    "image_source": "S저널",
+    "image_host": "www.s-journal.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VNUxTRk9SNzhhUm9zN29fSTNhcG5CRlZ0UEE5ZmhnT1JYdF81NFhyRUZEeGtWMmk2Q0RfNUxRLTdBSDJSckRUckVDcE5fUWd1cVhmU3owdVZLdi1id2ZMdlBjVjVuNTNJMEZEQXRWU2RnU1F4?oc=5": {
+    "image": "https://cdn.globalnewsagency.kr/news/photo/202612/513589_533699_3725.jpg",
+    "image_alt": "CJ ENM, 타임 ‘2026 최고의 K드라마’ 4편 선정",
+    "image_source": "글로벌뉴스통신GNA",
+    "image_host": "www.globalnewsagency.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yTlo5VVJxWFVZc3p1T0ZGNi1wZnVyWmM5TFRJbkFnS0F3VkdpUlh0WTBCbDU5VUUxZi0yVXJpVTNYUFg2dGxYYzdMRy1ESU5Fb2ZOSjdRUmpTRWfSAWBBVV95cUxNVXYwd1pPUGg0NXk4dXIwOU05SHJyc0wtalo0MFhhVno4ZjBoVmxyUUdLeWFZdktybnZpUVBEallsYkJOX2NTVHZWTFJIZjIzb0lhVjdZekVHUEVraWl4dlk?oc=5": {
+    "image": "https://img5.yna.co.kr/etc/inner/KR/2023/08/04/AKR20230804113051505_01_i_P4.jpg",
+    "image_alt": "'쇼쇼쇼'로 한국 가요계에 큰 획…황정태 전 KBS 이사 별세(종합)",
+    "image_source": "연합뉴스",
+    "image_host": "www.yna.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLbkk5V3l6WGlGZW9LZ2RlampEZVJyWlR2Um4yVVgyVkhiZl9DT3YxSDdfeTVUQ1psSGdNanpUQ2FreWpMbWFydGd6UW9RZG4xYVBha3VqeFdUcW4zZGoyZEZZZmJkOHFqV1RCcTdsUDFGTTNXT3dnVDZ1cDB5UQ?oc=5": {
+    "image": "https://image.brandbrief.co.kr/site/data/img/2026/12/21/2026122150399_0.jpg",
+    "image_alt": "[하나의 아시아①] 아시아 크리에이티비티를 더 특별하게 만드는 것은 무엇인가?",
+    "image_source": "브랜드브리프",
+    "image_host": "www.brandbrief.co.kr"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tMm5kTEZUSXUzdDdWWVFPbF93T183WWVnd3dtQUdSS0pNRTJ5T1BEYWYtU014dFMybFh3ajVxTnJUZ2pkcEtnMERvTVBTc25zczJJSURhM1B1VWpXNXRZTA?oc=5": {
+    "image": "https://www.newsspace.kr/data/photos/20261253/art_17984595704867_a2432a.jpg",
+    "image_alt": "[CEO혜윰] 현대차 3세 신우진, 해비치 TOM실장…지분 없지만 '경영수업' 무대는 그룹 계열사 급식",
+    "image_source": "뉴스스페이스",
+    "image_host": "www.newsspace.kr"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mY2dwVUN1aE52bUY2cjFVRTN1d3JZa05Ja3lSTHZoSUZOTmZTWVY4NkcteWxGVmxTZ3gwZ0V6a1R6MDhOWXpNMjRiV1EwVk93bkNDWEZnNlQwLUZOUlhNeXZSX0trUHR1RjVhYXZSd3ZqOVQ2aWRHYtIBeEFVX3lxTE1mY2dwVUN1aE52bUY2cjFVRTN1d3JZa05Ja3lSTHZoSUZOTmZTWVY4NkcteWxGVmxTZ3gwZ0V6a1R6MDhOWXpNMjRiV1EwVk93bkNDWEZnNlQwLUZOUlhNeXZSX0trUHR1RjVhYXZSd3ZqOVQ2aWRHYg?oc=5": {
+    "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002327238_web.jpg",
+    "image_alt": "SM C&C, '우발라2' 톱6 전원과 전속계약",
+    "image_source": "뉴시스",
+    "image_host": "mobile.newsis.com"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwZGNOSTgtamI3X1pzTjhMUm5BZGJKRGZaVGNEal9NUVd1a1dNcllnSXhmOUN0aEptT0V3ZEZIUlE0cDluU0Q3blRhVzF6ai1FX3hfZWVOUE53dXdm?oc=5": {
+    "image": "https://img.newspim.com/news/2026/12/22/2612220948551210_774_tc.jpg",
+    "image_alt": "공정위, '계약서 늑장 발급' 대홍기획·HS애드 등 광고사 5곳 제재",
+    "image_source": "뉴스핌",
+    "image_host": "www.newspim.com"
+  }
 }
